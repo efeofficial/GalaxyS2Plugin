@@ -351,8 +351,8 @@ public class PhoneManager {
                     else if (x == appleX[0] && y == appleY[0]) grid.append("§c● ");
                     else grid.append("§7· ");
                 }
-                if (y < 4) grid.append("
-");
+                if (y < 4) grid.append("\n");
+                
             }
             s.setHeader("§2§lYILAN | Skor: " + score[0] + " (Rekor: " + plugin.getDatabase().getSnakeHighScore(player.getUniqueId()) + ")");
             s.updateFirstLabel(grid.toString());
