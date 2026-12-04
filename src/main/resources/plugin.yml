@@ -1,0 +1,9 @@
+name: GalaxyS2Plugin
+version: 2.1
+main: tr.rp.phone.GalaxyS2Plugin
+api-version: '1.21'
+depend: [Vault]
+commands:
+  telefon:
+    description: Samsung Galaxy S II telefon verir
+    usage: /telefon
